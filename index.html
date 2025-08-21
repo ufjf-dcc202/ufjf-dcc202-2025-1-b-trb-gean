@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICEDew Valley</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>ICEDew Valley</h1>
+        <div class="hud">
+            <span>Dinheiro: <span id="money-display">100</span>$</span>
+            <button id="next-day-btn">Passar o Dia</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="farm-grid" class="grid-container"></div>
+
+        <div class="sidebar">
+            <div class="tools">
+                <h3>Ferramentas</h3>
+                <button class="tool" id="tool-hoe" data-tool="hoe">Enxada</button>
+                <button class="tool" id="tool-water" data-tool="water">Regador</button>
+                <button class="tool" id="tool-harvest" data-tool="harvest">Colher</button>
+            </div>
+            
+            <div class="seeds">
+                <h3>Sementes</h3>
+                <div class="seed-option" data-seed="cenoura">
+                    <img src="assets/cenoura_semente.png" alt="Semente de Cenoura">
+                    <span>Cenoura</span>
+                </div>
+                <div class="seed-option" data-seed="trigo">
+                    <img src="assets/trigo_semente.png" alt="Semente de Trigo">
+                    <span>Trigo</span>
+                </div>
+                <div class="seed-option" data-seed="tomate"> <img src="assets/tomate_semente.png" alt="Semente de Tomate">
+                    <span>Tomate</span>   
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/script.js"></script>
+</body>
